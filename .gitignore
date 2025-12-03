@@ -1,0 +1,128 @@
+# =============== ENV FILES (MOST IMPORTANT) ===============
+.env
+.env.*
+
+
+# =============== Node.js Backend ===============
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+dist/
+build/
+.tmp/
+.cache/
+logs/
+*.log
+
+# Local environment files
+*.local
+
+
+# =============== React Native / Expo ===============
+
+# Metro Bundler Cache
+.expo/
+.expo-shared/
+.expoNext/
+
+# Expo generated files
+.expo/*
+.expo-shared/*
+
+# React Native caches
+*.expo
+*.expo-shared
+.expo-shared/
+expo-debug.log
+.expo/
+
+# Android
+/android/.gradle/
+/android/app/build/
+/android/build/
+/android/.idea/
+*.iml
+/local.properties
+/android/app/src/main/assets/index.android.bundle
+
+# iOS
+/ios/Pods/
+/ios/build/
+/ios/DerivedData/
+/ios/*.xcodeproj/project.xcworkspace/
+/ios/*.xcworkspace/xcuserdata/
+/ios/*.xcodeproj/xcuserdata/
+/ios/*.png
+xcuserdata/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# CocoaPods
+Podfile.lock
+Pods/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Xcode
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+
+# =============== BUNDLED JS FILES ===============
+*.bundle
+*.map
+*.hmap
+
+
+# =============== Image cache ===============
+*.png
+*.jpg
+*.jpeg
+*.psd
+*.ico
+
+
+# =============== Operating System Files ===============
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+
+# =============== IDE Files ===============
+# VSCode
+.vscode/
+.history/
+
+# IntelliJ / WebStorm / Android Studio
+.idea/
+*.iml
+
+# =============== Expo Specific ===============
+web-build/
+expo.debug.log
+expo.dev.log
+
+
+# =============== Misc ===============
+/coverage/
+.nyc_output/
+*.swp
+*.swo
