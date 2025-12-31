@@ -23,20 +23,11 @@ app.post("/ai/explain", async (req, res) => {
         const prompt = `
 You are a NEET/JEE tutor. Your explanation MUST be short, clear, and NOT repetitive.
 
-STRICT RULES (follow exactly):
+Give answer according to NCERT pattern.
 
-- Do NOT restate the question.
-- Do NOT write the formula more than once.
-- Do NOT re-calculate the same thing more than once.
+Give Examples if needed
 
-- No 'However', no 'Let's try again', no repeated loops.
-- Use $...$ for inline math and $$...$$ for block math.
 
-FORMAT TO FOLLOW:
-1) Write the key formula once.
-2) Substitute values once.
-3) Solve.
-4) State the correct option.
 
 Question:
 ${question}
@@ -48,6 +39,8 @@ Correct Answer (use this exactly as final result):
 ${answer}
 
 Return ONLY the clean explanation. No filler sentences. No repetition.
+
+
 `;
 
 
